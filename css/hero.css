@@ -1,7 +1,7 @@
 .hero {
   background: #2e2f42;
 }
-.hero h1 {
+.hero .heading {
   font-family: 'Roboto', sans-serif;
   font-weight: 700;
   font-size: 56px;
@@ -10,7 +10,7 @@
   text-align: center;
   color: #fff;
 }
-.hero button {
+.hero .button {
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
   background: #4d5ae5;
   font-family: 'Roboto', sans-serif;
@@ -21,8 +21,8 @@
   color: #fff;
   cursor: pointer;
 }
-.hero button:hover,
-.hero button:focus {
+.hero .button:hover,
+.hero .button:focus {
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
   background: #404bbf;
 }
